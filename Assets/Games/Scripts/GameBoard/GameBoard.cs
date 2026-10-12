@@ -168,6 +168,7 @@ public class GameBoard : MonoBehaviour
         else
         {
             Debug.Log($"[GameBoard] Second cell selected: {cellID}");
+            lockChoiceCells = true;
             if (lastChosenCellID == cellID)
             {
                 Debug.Log("[GameBoard] Match found!");
@@ -224,11 +225,11 @@ public class GameBoard : MonoBehaviour
                 this.gameObject.SetActive(false);
             }
         }
+        lockChoiceCells = false;
     }
 
     private async void ResetWrongChosenCells(int cellID_01, int cellID_02)
     {
-        lockChoiceCells = true;
         await UniTask.Delay(1000);
         ResetWrongChosenCell(cellID_01);
         ResetWrongChosenCell(cellID_02);

@@ -78,6 +78,8 @@ public class GameCell : MonoBehaviour
 
         isSelected = true;
 
+        // Notify GameBoard before the card start flipping to front
+        onCellSelected?.Invoke(GameCell_ID);
         FlipToFront();
     }
 
@@ -123,9 +125,6 @@ public class GameCell : MonoBehaviour
                     .OnComplete(() =>
                     {
                         isFlipping = false;
-
-                        // Notify GameBoard after the card is revealed.
-                        onCellSelected?.Invoke(GameCell_ID);
                     });
             });
     }
