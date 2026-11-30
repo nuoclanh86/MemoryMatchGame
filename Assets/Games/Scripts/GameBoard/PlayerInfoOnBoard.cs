@@ -46,7 +46,8 @@ public class PlayerInfoOnBoard : MonoBehaviour
 
     public void SetPlayerTurn(bool isPlayerTurn)
     {
-        vfxPlayerTurn.SetActive(isPlayerTurn);
+        if (vfxPlayerTurn != null)
+            vfxPlayerTurn.SetActive(isPlayerTurn);
         backgroundImage.SetActive(!isPlayerTurn);
     }
 }
