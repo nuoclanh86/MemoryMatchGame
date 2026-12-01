@@ -140,8 +140,7 @@ MonoBehaviour:
   avatarImage: {fileID: 6009601430409602527}
   playerName: {fileID: 1579203942647074511}
   playerScore: {fileID: 6670096774958022712}
-  vfxPlayerTurn: {fileID: 0}
-  backgroundImage: {fileID: 5861731264471445482}
+  vfxPlayerTurnImage: {fileID: 5861731264471445482}
 --- !u!1 &3282893112053513328
 GameObject:
   m_ObjectHideFlags: 0
